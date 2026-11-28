@@ -322,11 +322,11 @@ export const GITHUB_REPOS: GithubRepoInfo[] = [
     name: "SocialMind-Ai",
     description: "Social media analytics and content strategy workspace with AI-assisted planning and optional memory and platform integrations.",
     stars: 0,
-    forks: 0,
+    forks: 3,
     language: "TypeScript",
     url: "https://github.com/Nagarjuna-1322/SocialMind-Ai",
     topics: ["social-media", "analytics", "ai", "content-strategy", "react", "typescript"],
-    updatedAt: "2026"
+    updatedAt: "2026-11-07"
   },
   {
     name: "TERRANEX",
@@ -336,7 +336,7 @@ export const GITHUB_REPOS: GithubRepoInfo[] = [
     language: "TypeScript",
     url: "https://github.com/Nagarjuna-1322/TERRANEX",
     topics: ["flood-intelligence", "road-accessibility", "gis", "leaflet", "pwa"],
-    updatedAt: "2026"
+    updatedAt: "2026-11-28"
   },
   {
     name: "carrer-path-prdictor",
@@ -346,7 +346,7 @@ export const GITHUB_REPOS: GithubRepoInfo[] = [
     language: "Python",
     url: "https://github.com/Nagarjuna-1322/carrer-path-prdictor",
     topics: ["machine-learning", "spacy", "career-guidance", "fastapi"],
-    updatedAt: "2026"
+    updatedAt: "2026-09-07"
   },
   {
     name: "scholarship-Finder",
@@ -356,7 +356,7 @@ export const GITHUB_REPOS: GithubRepoInfo[] = [
     language: "TypeScript",
     url: "https://github.com/Nagarjuna-1322/scholarship-Finder",
     topics: ["scholarships", "gemini", "genkit", "nextjs", "firebase"],
-    updatedAt: "2026"
+    updatedAt: "2026-11-11"
   },
   {
     name: "python",
@@ -366,17 +366,17 @@ export const GITHUB_REPOS: GithubRepoInfo[] = [
     language: "Python",
     url: "https://github.com/Nagarjuna-1322/python",
     topics: ["python", "learning"],
-    updatedAt: "2026"
+    updatedAt: "2026-11-27"
   },
   {
     name: "practise",
     description: "Web development practice repository.",
     stars: 0,
     forks: 0,
-    language: "JavaScript",
+    language: "HTML",
     url: "https://github.com/Nagarjuna-1322/practise",
     topics: ["javascript", "web-development", "learning"],
-    updatedAt: "2026"
+    updatedAt: "2026-10-28"
   },
   {
     name: "portfolio",
@@ -386,10 +386,9 @@ export const GITHUB_REPOS: GithubRepoInfo[] = [
     language: "TypeScript",
     url: "https://github.com/Nagarjuna-1322/portfolio",
     topics: ["portfolio", "react", "typescript", "web-development"],
-    updatedAt: "2026"
+    updatedAt: "2026-11-28"
   }
 ];
-
 export const SOCIAL_LINKS: SocialLink[] = [
   {
     label: "GitHub",
