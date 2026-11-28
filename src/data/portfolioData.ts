@@ -5,268 +5,174 @@ export const PERSONAL_INFO = {
   fullName: "M. Nagarjuna Reddy",
   profilePhoto: "/profile.jpg",
   headline: "B.Tech student specializing in Artificial Intelligence & Machine Learning",
-  tagline: "AI & ML Student • Full-Stack Developer • Curious Builder",
+  tagline: "AI & ML Student • Full-Stack Developer • Practical AI Builder",
   status: "Available for Internships & Opportunities",
   location: "Hyderabad, India",
   phone: "+91 7569304566",
   email: "mmnagarjunareddy@gmail.com",
   githubUrl: "https://github.com/Nagarjuna-1322",
   githubUsername: "Nagarjuna-1322",
-  linkedinUrl: "https://linkedin.com/in/m-nagarjuna-reddy-ab00b5323",
-  resumePath: "/resume.pdf", // Easily replaceable resume file path
-  summary: "B.Tech student specializing in Artificial Intelligence and Machine Learning at Guru Nanak Institutions in Hyderabad. Builds full-stack applications and explores practical uses of generative AI, including ScholarAI, an AI-powered scholarship discovery and application assistant.",
-  bio: "Curious about how AI can make everyday tasks easier. I learn by building, experimenting with prompts and tools, and contributing to technical communities.",
+  linkedinUrl: "https://www.linkedin.com/in/m-nagarjuna-reddy-abo2052028/",
+  resumePath: "/resume.pdf",
+  summary: "B.Tech student specializing in Artificial Intelligence and Machine Learning at Guru Nanak Institutions in Hyderabad. I build practical AI and full-stack projects, including tools for flood-aware road accessibility, career guidance, scholarship discovery, and social media content strategy.",
+  bio: "I learn by turning ideas into working applications and exploring how AI can solve useful, everyday problems. I also contribute to student tech communities, including the IGNITE AI & ML hackathon organizing committee.",
   languagesSpoken: [
     { name: "Telugu", level: "Native" },
     { name: "English", level: "Fluent" },
     { name: "Hindi", level: "Conversational" }
   ],
   stats: [
-    { label: "B.Tech CGPA", value: "7.75 / 10" },
-    { label: "Public Repos", value: "7 Repos" },
-    { label: "Live Deployed", value: "3 Apps" },
-    { label: "Hackathon Win", value: "1st Place" }
+    { label: "Education", value: "B.Tech • AI & ML" },
+    { label: "Public Repositories", value: "9" },
+    { label: "Featured Projects", value: "4" },
+    { label: "Community", value: "IGNITE 2026" }
   ]
 };
 
 export const ABOUT_CARDS = [
   {
-    title: "Full-Stack Developer",
-    subtitle: "Modern Web & APIs",
-    desc: "Building scalable web apps with React, Next.js, TypeScript, and clean backend APIs using FastAPI and Node.js.",
-    icon: "Code2"
-  },
-  {
-    title: "AI & ML Specialist",
-    subtitle: "spaCy NLP & Predictive ML",
-    desc: "Implementing TF-IDF matching models, spaCy resume parsing for 200+ skills, and predictive intelligence.",
+    title: "Applied AI & Machine Learning",
+    subtitle: "NLP, recommendations & content tools",
+    desc: "Building project-based applications that use skill matching, text analysis, and AI-assisted recommendations.",
     icon: "Brain"
   },
   {
-    title: "Generative AI Pioneer",
-    subtitle: "Gemini & Genkit Flows",
-    desc: "Engineering AI assistants, automated essay generation, and geospatial routing intelligence with Google Gemini.",
-    icon: "Sparkles"
+    title: "Full-Stack Applications",
+    subtitle: "React, TypeScript & Python",
+    desc: "Developing web products with modern frontends, API backends, authentication, and data services.",
+    icon: "Code2"
   },
   {
-    title: "Product Prototyper",
-    subtitle: "Rapid Deployment & Cloud",
-    desc: "Deploying end-to-end applications to Vercel and Firebase with real-time Firestore synchronization and Docker.",
+    title: "Maps & Public Safety",
+    subtitle: "Flood intelligence & road access",
+    desc: "Exploring geospatial tools and offline-first reporting through TerraNex, a flood-aware road accessibility platform.",
+    icon: "Map"
+  },
+  {
+    title: "Learning Through Building",
+    subtitle: "Projects, courses & community",
+    desc: "Growing through hands-on projects, ongoing AI learning, and collaboration on student technical events.",
     icon: "Rocket"
   }
 ];
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    id: "programming-backend",
-    name: "Programming & Backend",
-    iconName: "Terminal",
-    description: "Core languages and robust backend application architectures.",
-    skills: [
-      {
-        name: "Python",
-        proficiency: "Proficient",
-        description: "Primary language for Machine Learning, FastAPI backends, spaCy NLP pipelines, and data processing.",
-        tags: ["FastAPI", "AI/ML", "spaCy", "scikit-learn"],
-        highlight: true
-      },
-      {
-        name: "TypeScript / JavaScript",
-        proficiency: "Proficient",
-        description: "Type-safe modern web application logic, asynchronous flows, ES6+, and Node.js / Express microservices.",
-        tags: ["TypeScript", "ES6+", "Node.js", "Express"],
-        highlight: true
-      },
-      {
-        name: "Java",
-        proficiency: "Intermediate",
-        description: "Solid foundational knowledge of Object-Oriented Programming (OOP), algorithmic thinking, and data structures.",
-        tags: ["OOP", "Data Structures"],
-        highlight: false
-      }
-    ]
-  },
-  {
-    id: "web-dev",
-    name: "Web & Frontend",
-    iconName: "Layout",
-    description: "Modern frontend frameworks delivering responsive, dynamic, and accessible user experiences.",
-    skills: [
-      {
-        name: "React & Next.js",
-        proficiency: "Proficient",
-        description: "Component architecture, server and client components, custom hooks, and full-stack interactive UIs.",
-        tags: ["React 19", "Next.js", "Vite", "SPA"],
-        highlight: true
-      },
-      {
-        name: "Tailwind CSS & Styling",
-        proficiency: "Proficient",
-        description: "Utility-first design systems, responsive layouts, CSS3 animations, and sleek dark mode interfaces.",
-        tags: ["Tailwind 4", "Responsive", "UI/UX"],
-        highlight: true
-      },
-      {
-        name: "Data Viz & 3D Graphics",
-        proficiency: "Proficient",
-        description: "Interactive data charting with Recharts, interactive GIS maps with Leaflet, and WebGL 3D scenes with Three.js.",
-        tags: ["Three.js", "Leaflet", "Recharts"],
-        highlight: true
-      }
-    ]
-  },
-  {
-    id: "ai-genai",
-    name: "AI, ML & NLP",
+    id: "ai-ml",
+    name: "AI, Machine Learning & NLP",
     iconName: "BrainCircuit",
-    description: "Applied machine learning, NLP extraction, and generative AI orchestration.",
+    description: "Tools and methods used in AI and career-guidance projects.",
     skills: [
-      {
-        name: "Generative AI & Gemini",
-        proficiency: "Core Focus",
-        description: "Google Gemini SDK, Genkit flows, multimodal prompting, structured JSON schema outputs, and agentic workflows.",
-        tags: ["Google Gemini", "Genkit", "Agents", "Prompting"],
-        highlight: true
-      },
-      {
-        name: "NLP & spaCy",
-        proficiency: "Core Focus",
-        description: "Natural Language Processing, entity extraction, PDF resume skill parsing (200+ technical skills), and tokenization.",
-        tags: ["spaCy", "NLP", "Text Mining"],
-        highlight: true
-      },
-      {
-        name: "scikit-learn & TF-IDF",
-        proficiency: "Proficient",
-        description: "Predictive modeling, TF-IDF vectorization, cosine similarity matching algorithms, and score ranking.",
-        tags: ["scikit-learn", "TF-IDF", "Cosine Sim"],
-        highlight: true
-      }
+      { name: "Python", proficiency: "Familiar", description: "Used for backend and machine-learning project work.", tags: ["FastAPI", "scikit-learn", "spaCy"], highlight: true },
+      { name: "Machine Learning", proficiency: "Familiar", description: "Applied TF-IDF and cosine similarity to career-path matching.", tags: ["TF-IDF", "Cosine similarity"], highlight: true },
+      { name: "Generative AI", proficiency: "Familiar", description: "Exploring AI-assisted search, explanations, writing, and content strategy.", tags: ["Gemini", "Genkit", "LLMs"], highlight: true }
     ]
   },
   {
-    id: "cloud-devops",
-    name: "Cloud, Database & DevOps",
-    iconName: "Cloud",
-    description: "Cloud databases, containerization, deployment platforms, and developer tooling.",
+    id: "web",
+    name: "Web Development",
+    iconName: "Layout",
+    description: "Frontend technologies used across the portfolio's featured applications.",
     skills: [
-      {
-        name: "Firebase",
-        proficiency: "Proficient",
-        description: "Real-time Cloud Firestore, Firebase Authentication, security rules, and Firebase Hosting.",
-        tags: ["Firestore", "NoSQL", "Real-time", "Auth"],
-        highlight: true
-      },
-      {
-        name: "Git & GitHub",
-        proficiency: "Proficient",
-        description: "Branch management, pull requests, continuous open-source repository maintenance, and collaborative code reviews.",
-        tags: ["VCS", "GitHub", "Collaboration"],
-        highlight: true
-      },
-      {
-        name: "Docker & Vercel",
-        proficiency: "Intermediate",
-        description: "Docker containerization for backend microservices and automated continuous production deployments on Vercel.",
-        tags: ["Docker", "Vercel", "CI/CD"],
-        highlight: true
-      },
-      {
-        name: "AWS & Power BI",
-        proficiency: "Intermediate",
-        description: "Fundamental cloud compute/storage concepts and business intelligence data dashboarding.",
-        tags: ["AWS", "Power BI", "Cloud"],
-        highlight: false
-      }
+      { name: "TypeScript & JavaScript", proficiency: "Familiar", description: "Used to build web interfaces and application logic.", tags: ["TypeScript", "JavaScript"], highlight: true },
+      { name: "React & Next.js", proficiency: "Familiar", description: "Used for interactive frontends and full-stack web applications.", tags: ["React", "Next.js", "Vite"], highlight: true },
+      { name: "Tailwind CSS", proficiency: "Familiar", description: "Used to style responsive application interfaces.", tags: ["Tailwind CSS", "Responsive UI"], highlight: true }
+    ]
+  },
+  {
+    id: "backend-data",
+    name: "Backend, Data & Mapping",
+    iconName: "Cloud",
+    description: "Application services and infrastructure represented in project repositories.",
+    skills: [
+      { name: "APIs & Backend", proficiency: "Familiar", description: "Built with Python FastAPI and Node.js / Express application services.", tags: ["FastAPI", "Express", "REST"], highlight: true },
+      { name: "Data & Authentication", proficiency: "Familiar", description: "Project experience with Firebase, Supabase, and MySQL-compatible data services.", tags: ["Firebase", "Supabase", "MySQL"], highlight: true },
+      { name: "Maps & Offline Web", proficiency: "Familiar", description: "Exploring GIS maps, road accessibility, and offline-first progressive web apps.", tags: ["Leaflet", "OpenStreetMap", "PWA"], highlight: true },
+      { name: "Development Tools", proficiency: "Familiar", description: "Project setup and deployment configurations include Docker and Vercel.", tags: ["Docker", "Vercel", "GitHub"], highlight: false }
     ]
   }
 ];
 
 export const PROJECTS: Project[] = [
   {
-    id: "terranex",
-    title: "TERRANEX – Smart Logistics & Accessibility Intelligence",
-    category: "AI / ML",
+    id: "socialmind-ai",
+    title: "SocialMind AI — Social Content Intelligence",
+    category: "Full Stack",
     featured: true,
-    tagline: "AI-powered terrain accessibility intelligence & smart routing for India's North Eastern Region.",
-    description: "Engineered an AI-powered smart logistics and accessibility intelligence platform (Remix TerraNex) built to solve navigation and supply chain bottlenecks in challenging terrains. Combines Google GenAI (Gemini) routing intelligence with interactive Leaflet geospatial mapping, hazard avoidance heuristics, and environmental sensor telemetry.",
-    technologies: ["React 19", "TypeScript", "Google GenAI", "Leaflet Maps", "Express", "Tailwind CSS"],
-    githubUrl: "https://github.com/Nagarjuna-1322/TERRANEX",
-    liveDemoUrl: "https://github.com/Nagarjuna-1322/TERRANEX",
+    tagline: "An AI-assisted workspace for learning from post performance and planning what to publish next.",
+    description: "SocialMind brings post analytics, brand context, content history, and strategy drafting into one workspace. The repository includes sample data and optional integrations for AI generation, long-term memory, authentication, and Instagram media import.",
+    technologies: ["React", "TypeScript", "Vite", "Express", "tRPC", "Supabase", "Drizzle"],
+    githubUrl: "https://github.com/Nagarjuna-1322/SocialMind-Ai",
     metrics: [
-      { label: "AI Engine", value: "Gemini SDK" },
-      { label: "Geospatial", value: "Leaflet GIS" },
-      { label: "Target Scope", value: "NER Terrain" }
+      { label: "Core workflow", value: "Analyze → Plan → Create" },
+      { label: "Demo workspace", value: "TechNova sample data" },
+      { label: "Integrations", value: "Optional services" }
     ],
     modalDetails: {
-      problem: "Logistics, disaster relief, and accessibility in rugged mountainous areas (like India's North Eastern Region) face severe delays due to landslides, unpredictable weather, and lack of real-time terrain intelligence.",
-      solution: "TERRANEX analyzes geographical topography, accessibility barriers, and dynamic route conditions using Gemini AI reasoning paired with high-performance Leaflet geospatial mapping to provide actionable navigation guidance.",
+      problem: "Creators and small teams often review post performance, remember what worked, and plan new content in separate tools.",
+      solution: "SocialMind combines stored post outcomes and brand preferences with analytics and AI-assisted strategy and content drafts. Its README clearly identifies external services as optional and describes fallbacks when integrations are unavailable.",
       keyFeatures: [
-        "Interactive terrain and route mapping with custom GIS boundary overlays using Leaflet",
-        "AI-assisted accessibility intelligence analyzing risk factors, elevation, and road viability",
-        "Dynamic routing heuristics powered by Google GenAI models",
-        "Sensor telemetry integration (camera/geolocation interfaces) for real-time reporting",
-        "Responsive, high-contrast dashboard with live status indicators and telemetry cards"
+        "Analytics for reach, engagement, topics, formats, and posting times",
+        "Content history with sample data and manual post entry",
+        "Strategy suggestions and content drafts informed by available evidence",
+        "Optional Hindsight memory, LLM generation, Supabase authentication, and Instagram media import"
       ],
       techStackDetails: [
-        { category: "Frontend & UI", tools: ["React 19", "TypeScript", "Tailwind CSS", "Motion", "Lucide Icons"] },
-        { category: "Geospatial & Mapping", tools: ["Leaflet", "@types/leaflet", "OpenStreetMap GIS Tile Engine"] },
-        { category: "AI & Intelligence", tools: ["Google GenAI (Gemini SDK)", "Terrain Risk Heuristics"] },
-        { category: "Backend / Services", tools: ["Express", "Node.js", "RESTful Routing APIs"] }
+        { category: "Frontend", tools: ["React", "TypeScript", "Vite", "Tailwind CSS"] },
+        { category: "Backend", tools: ["Node.js", "Express", "tRPC", "Zod"] },
+        { category: "Data & integrations", tools: ["Drizzle", "MySQL-compatible database", "Supabase Auth", "Hindsight", "Instagram API"] }
       ],
       developmentProcess: [
-        "Studied terrain navigation and supply challenges unique to high-altitude and rugged environments.",
-        "Constructed the geospatial map viewport utilizing Leaflet with smooth interactive controls.",
-        "Integrated the Google GenAI TypeScript SDK on the server side to analyze route risks and synthesize accessibility advisories.",
-        "Designed real-time metrics dashboards displaying weather impact, slope difficulty, and transit feasibility."
+        "Designed a sample workspace so the analytics experience can be explored without connecting a social account.",
+        "Organized the application into content history, analytics, strategy, and content generation workflows.",
+        "Documented optional services and fallback behavior so the interface can communicate integration status."
       ],
       architectureHighlights: [
-        "Full-stack architecture with Express proxying Gemini API requests securely",
-        "Lightweight Leaflet vector rendering preventing UI lag on high zoom levels",
-        "Modular terrain risk scoring algorithm"
+        "React client with Express and tRPC application services",
+        "Shared validation and type definitions using Zod",
+        "Optional integrations are reported explicitly rather than assumed to be connected"
       ]
     }
   },
   {
-    id: "scholar-ai",
-    title: "ScholarAI – AI-Based Scholarship Finder",
+    id: "terranex",
+    title: "TerraNex — Flood Intelligence & Road Accessibility",
     category: "AI / ML",
     featured: true,
-    tagline: "AI educational assistant featuring natural language scholarship discovery and automated essay drafts.",
-    description: "Developed and deployed a production web platform helping students navigate scholarship opportunities with Gemini AI and Genkit. Features natural language search, personalized eligibility matching explanations, automated draft essay synthesis, and real-time Firebase Firestore data synchronization.",
-    technologies: ["Next.js", "React", "TypeScript", "Google Gemini", "Genkit", "Tailwind CSS", "Firebase", "Zod"],
-    githubUrl: "https://github.com/Nagarjuna-1322/scholar-ai",
-    liveDemoUrl: "https://scholar-ai-seven-lac.vercel.app",
+    tagline: "A flood-aware road status and accessibility platform for safer route decisions.",
+    description: "TerraNex classifies road reports as accessible, caution, blocked, or unknown; maps incidents; evaluates route accessibility; and supports offline reporting with later synchronization. The project is designed for flood-prone regions, initially focusing on India's North Eastern Region.",
+    technologies: ["Next.js", "TypeScript", "FastAPI", "Leaflet", "OpenStreetMap", "scikit-learn", "PostGIS"],
+    githubUrl: "https://github.com/Nagarjuna-1322/TERRANEX",
     metrics: [
-      { label: "AI Engine", value: "Gemini + Genkit" },
-      { label: "Feature", value: "Essay Generator" },
-      { label: "Deployment", value: "Live on Vercel" }
+      { label: "Road status", value: "4 classifications" },
+      { label: "Field use", value: "Offline-first PWA" },
+      { label: "Mapping", value: "Interactive GIS" }
     ],
     modalDetails: {
-      problem: "Students frequently miss out on critical government and private financial grants because scholarship opportunities are scattered across hundreds of disparate portals with complex, legalistic eligibility criteria.",
-      solution: "ScholarAI consolidates scholarship opportunities into an intelligent, centralized platform. It uses Gemini AI and Genkit to parse requirements, match students with optimal funding opportunities, and even draft tailored application essays.",
+      problem: "Flooding and changing road conditions can make route decisions difficult for people and response teams in flood-prone regions.",
+      solution: "TerraNex brings incident reports, road-status classification, map-based review, and route accessibility into a public-safety platform.",
       keyFeatures: [
-        "Natural language scholarship queries powered by Google Gemini and Genkit",
-        "Personalized eligibility advisor providing clear qualification checklists and match percentages",
-        "Automated AI Scholarship Essay Generator crafting customized, high-quality application drafts",
-        "Secure Firebase Firestore backend delivering instant updates on deadlines and applications",
-        "Saved applications tracker to ensure students never miss an upcoming submission deadline"
+        "Accessible, caution, blocked, and unknown road classifications",
+        "Interactive map with road reports, incident markers, search, and filters",
+        "Text classification, duplicate detection, conflict handling, and explainable confidence scoring",
+        "Route evaluation that avoids verified blocked roads and highlights caution zones",
+        "Offline report queue with synchronization when connectivity returns",
+        "Authority tools for verification, incident review, and geographic analytics"
       ],
       techStackDetails: [
-        { category: "Frontend & Full Stack", tools: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Lucide React"] },
-        { category: "AI & Generation", tools: ["Google Gemini API", "Genkit", "Prompt Engineering", "Zod Validation"] },
-        { category: "Backend & Database", tools: ["Firebase Firestore", "Firebase Authentication", "Vercel Serverless"] }
+        { category: "Frontend", tools: ["Next.js", "Leaflet", "OpenStreetMap"] },
+        { category: "Backend & data", tools: ["FastAPI", "PostgreSQL", "PostGIS", "Redis", "SQLAlchemy"] },
+        { category: "AI & offline support", tools: ["scikit-learn", "Rule-based classification", "Service Worker", "IndexedDB"] }
       ],
       developmentProcess: [
-        "Engineered the responsive Next.js frontend with intuitive natural language search input.",
-        "Integrated Firebase Firestore with real-time listeners for instantaneous updates on deadlines.",
-        "Constructed Gemini prompt chains via Genkit to extract criteria and generate structured essay drafts.",
-        "Deployed to Vercel with automated CI/CD pipeline and environment secret shielding."
+        "Defined road-state categories and freshness rules for incident reports.",
+        "Combined map-based reporting with classification, duplicate checks, and conflict review.",
+        "Added route evaluation and offline report queuing for unreliable network conditions."
       ],
       architectureHighlights: [
-        "Real-time database sync for instant status updates",
-        "Type-safe schema validation using Zod for AI output predictability",
-        "Deployed production build running on Vercel"
+        "Geospatial data and incident review are organized around road accessibility",
+        "Offline reports synchronize when connectivity becomes available",
+        "Confidence scoring and report conflicts are surfaced for human review"
       ]
     }
   },
@@ -275,123 +181,78 @@ export const PROJECTS: Project[] = [
     title: "AI-Driven Career Path Predictor",
     category: "AI / ML",
     featured: true,
-    tagline: "ML platform with spaCy resume parsing, TF-IDF skill matching, and personalized 6-12 month roadmaps.",
-    description: "Full-stack intelligent career guidance platform that parses PDF resumes using spaCy NLP (extracting 200+ technical skills), matches user vectors against 15+ career paths via TF-IDF vectorization and cosine similarity, and synthesizes 6-12 month personalized learning roadmaps with Recharts data visualizers.",
-    technologies: ["Python", "FastAPI", "spaCy NLP", "scikit-learn", "React", "Recharts", "Firebase", "Docker"],
+    tagline: "Resume skill analysis, career matching, and personalized learning roadmaps.",
+    description: "This application parses PDF resumes with spaCy, matches skills to 15+ career paths using TF-IDF and cosine similarity, and prepares 6–12 month learning roadmaps. It includes a demo mode that works without Firebase setup.",
+    technologies: ["Python", "FastAPI", "spaCy", "scikit-learn", "React", "Tailwind CSS", "Firebase", "Docker"],
     githubUrl: "https://github.com/Nagarjuna-1322/carrer-path-prdictor",
-    liveDemoUrl: "https://carrer-path-prdictor.vercel.app",
     metrics: [
-      { label: "NLP Extraction", value: "200+ Skills (spaCy)" },
-      { label: "ML Matching", value: "TF-IDF + Cosine" },
-      { label: "Status", value: "Live on Vercel" }
+      { label: "Career paths", value: "15+" },
+      { label: "Matching", value: "TF-IDF + cosine similarity" },
+      { label: "Roadmaps", value: "6–12 months" }
     ],
     modalDetails: {
-      problem: "Students and early professionals struggle to identify which technology careers best fit their existing skills and lack structured, month-by-month roadmaps to bridge their technical gaps.",
-      solution: "A machine-learning career guidance platform that extracts skills directly from uploaded resumes or manual input, compares them mathematically against industry role vectors, and generates a personalized learning plan.",
+      problem: "Students and early-career professionals need help connecting their existing skills with suitable roles and concrete learning steps.",
+      solution: "The application extracts skills from resumes or text, compares them with career profiles, identifies gaps, and generates a learning roadmap.",
       keyFeatures: [
-        "PDF Resume Parser extracting 200+ technical skills automatically using spaCy NLP entity recognition",
-        "Machine Learning Career Matching using TF-IDF vectorization and cosine similarity across 15+ career paths",
-        "Interactive Skill Gap Analysis detailing strengths, missing competencies, and high-value certifications",
-        "Dynamic 6-12 month personalized learning roadmap with curated courses, documentation, and milestones",
-        "Demo Mode with preloaded profiles (Beginner Python, Frontend Dev, Data Analyst) for immediate testing"
+        "PDF resume analysis and skill extraction using spaCy",
+        "Career matching with TF-IDF vectorization and cosine similarity",
+        "Skill-gap views and personalized learning roadmaps",
+        "Demo mode for exploring the application without Firebase setup"
       ],
       techStackDetails: [
-        { category: "ML & NLP Backend", tools: ["Python 3.9+", "FastAPI", "spaCy NLP", "scikit-learn (TF-IDF)", "PyPDF2"] },
-        { category: "Frontend UI", tools: ["React 18", "TypeScript", "Tailwind CSS", "Recharts", "Lucide React"] },
-        { category: "Database & Auth", tools: ["Firebase Firestore", "Firebase Authentication"] },
-        { category: "DevOps & Infrastructure", tools: ["Docker", "Vercel", "Uvicorn"] }
+        { category: "Backend", tools: ["Python", "FastAPI", "Pydantic"] },
+        { category: "Machine learning", tools: ["spaCy", "scikit-learn", "TF-IDF"] },
+        { category: "Frontend & services", tools: ["React", "Tailwind CSS", "Recharts", "Firebase"] }
       ],
       developmentProcess: [
-        "Trained and configured spaCy pattern matching to identify over 200 software and AI skill keywords.",
-        "Constructed TF-IDF vectorizers and cosine distance scoring algorithms for 15+ canonical career paths.",
-        "Built FastAPI backend endpoints with Pydantic schemas and CORS configuration.",
-        "Created an interactive React dashboard with Recharts skill radar and step-by-step roadmap milestones."
+        "Created resume and text analysis flows for extracting skills.",
+        "Compared extracted skills with career profiles using vector similarity.",
+        "Presented skill gaps and learning milestones through an interactive frontend."
       ],
       architectureHighlights: [
-        "Sub-second NLP resume skill extraction and vector similarity scoring",
-        "Clean separation between FastAPI ML service and responsive React frontend",
-        "Real-time Firestore user profile synchronization and saved roadmap history"
+        "Separate FastAPI backend and React frontend",
+        "Resume analysis and career matching are separate application steps",
+        "Demo mode supports exploration without configured Firebase services"
       ]
     }
   },
   {
-    id: "protfolio-3d",
-    title: "Interactive 3D Engineering Portfolio",
-    category: "Web Development",
-    featured: false,
-    tagline: "Modern 3D portfolio featuring Three.js WebGL canvas, Lenis inertial scroll, and Firebase visitor tracking.",
-    description: "Architected a high-performance 3D developer portfolio showcasing interactive WebGL experiences, ATS-optimized resume exports, real-time Firebase telemetry, and a futuristic dark cyber aesthetic.",
-    technologies: ["React 19", "Three.js", "TypeScript", "Tailwind CSS", "Motion", "Lenis", "Firebase"],
-    githubUrl: "https://github.com/Nagarjuna-1322/protfolio",
-    liveDemoUrl: "https://protfolio-7iup.vercel.app/",
+    id: "scholar-ai",
+    title: "ScholarAI — Scholarship Discovery Assistant",
+    category: "AI / ML",
+    featured: true,
+    tagline: "Natural-language scholarship search with personalized explanations and essay drafts.",
+    description: "ScholarAI helps students find relevant scholarships, understand why an opportunity may fit, and prepare application essay drafts. Its README describes a Next.js and React app using Gemini through Genkit, with Firebase services.",
+    technologies: ["Next.js", "React", "TypeScript", "Gemini", "Genkit", "Firebase", "Zod", "Tailwind CSS"],
+    githubUrl: "https://github.com/Nagarjuna-1322/scholarship-Finder",
     metrics: [
-      { label: "3D Visuals", value: "Three.js WebGL" },
-      { label: "Scroll Feel", value: "Lenis Smooth" },
-      { label: "Analytics", value: "Real-time Firebase" }
+      { label: "Search", value: "Natural language" },
+      { label: "Guidance", value: "Eligibility explanations" },
+      { label: "Writing", value: "Essay drafts" }
     ],
     modalDetails: {
-      problem: "Traditional developer resumes and flat portfolio websites fail to visually demonstrate frontend graphics capability, performance optimization, and interactive state management.",
-      solution: "Built a fully immersive, interactive portfolio integrating 3D WebGL scenes, smooth scroll physics, and comprehensive engineering project breakdowns.",
+      problem: "Scholarship opportunities and eligibility information can be difficult for students to find and compare.",
+      solution: "ScholarAI brings scholarship discovery, personalized suitability explanations, and essay drafting into a student-focused application.",
       keyFeatures: [
-        "Interactive 3D Holographic Quantum Core and rotating 3D orbital skill spheres built with Three.js",
-        "Lenis inertial smooth scrolling delivering high-framerate visual transitions",
-        "ATS-optimized interactive Resume Modal with one-click print, copy, and PDF download",
-        "Real-time Firebase Firestore visitor telemetry counter and security rules",
-        "Responsive, mobile-friendly design with fluid touch controls"
+        "Natural-language scholarship search",
+        "AI explanations of scholarship suitability",
+        "Personalized scholarship essay drafts",
+        "Student dashboard for exploring and managing opportunities"
       ],
       techStackDetails: [
-        { category: "Frontend & 3D", tools: ["React 19", "Three.js", "TypeScript", "Motion", "Tailwind CSS"] },
-        { category: "Smooth Scroll", tools: ["@studio-freight/lenis", "Custom scroll hooks"] },
-        { category: "Database & Backend", tools: ["Firebase Firestore", "Vite", "Vercel"] }
+        { category: "Frontend", tools: ["Next.js", "React", "TypeScript", "Tailwind CSS"] },
+        { category: "AI", tools: ["Google Gemini", "Genkit", "Zod"] },
+        { category: "Backend & services", tools: ["Firebase"] }
       ],
       developmentProcess: [
-        "Modeled mathematical particle clouds, icosahedron meshes, and ring geometries in Three.js.",
-        "Integrated Lenis smooth scrolling for cinematic page navigation.",
-        "Built ATS-compliant structured resume view with copy-to-clipboard functionality.",
-        "Configured atomic visitor counting in Cloud Firestore."
+        "Built a student-facing web application for scholarship discovery.",
+        "Connected AI flows for search, suitability explanations, and essay drafting.",
+        "Used Firebase services for application data and backend support."
       ],
       architectureHighlights: [
-        "Optimized WebGL render loops pausing when canvas elements are offscreen",
-        "Sub-second page load times with asset lazy-loading",
-        "Zero layout shifts across desktop and mobile viewports"
-      ]
-    }
-  },
-  {
-    id: "python-algorithms",
-    title: "Python Core & Algorithmic Computing",
-    category: "Full Stack",
-    featured: false,
-    tagline: "Curated repository of Python algorithms, data structures, and computational problem solving.",
-    description: "Open-source codebase showcasing idiomatic Python programming, algorithmic computing, recursion, object-oriented design patterns, and utility scripts.",
-    technologies: ["Python 3", "Data Structures", "Algorithms", "OOP", "Scripts"],
-    githubUrl: "https://github.com/Nagarjuna-1322/python",
-    liveDemoUrl: "https://github.com/Nagarjuna-1322/python",
-    metrics: [
-      { label: "Language", value: "Python 3" },
-      { label: "Codebase", value: "Open Source" },
-      { label: "Focus", value: "Data Structures" }
-    ],
-    modalDetails: {
-      problem: "Mastering complex machine learning algorithms and technical coding assessments requires continuous, disciplined algorithmic problem solving in Python.",
-      solution: "Created a structured repository implementing core data structures, algorithms, and computational problem-solving workflows with clean, documented code.",
-      keyFeatures: [
-        "Implementation of core data structures: linked lists, trees, graphs, heaps, and hash maps",
-        "Sorting, searching, and dynamic programming algorithm implementations",
-        "Clean, PEP 8 compliant code structure with comprehensive comments",
-        "Practical helper scripts for data parsing, file transformations, and automation"
-      ],
-      techStackDetails: [
-        { category: "Language & Runtimes", tools: ["Python 3.9+", "Standard Library"] },
-        { category: "Concepts", tools: ["Data Structures", "Dynamic Programming", "Recursion", "OOP"] }
-      ],
-      developmentProcess: [
-        "Solved and documented algorithmic problems covering multiple complexity classes.",
-        "Structured modular packages for reusable data structure classes."
-      ],
-      architectureHighlights: [
-        "Clean algorithmic complexity analysis (time and space complexity)",
-        "Zero-dependency pure Python implementations"
+        "AI workflows are organized around search, explanation, and essay generation",
+        "Zod is used for validation",
+        "Gemini is integrated through Genkit"
       ]
     }
   }
@@ -400,48 +261,17 @@ export const PROJECTS: Project[] = [
 export const JOURNEY_MILESTONES: JourneyMilestone[] = [
   {
     id: "gnit-btech",
-    period: "2024 — 2028",
-    year: "Present (3rd Year)",
+    period: "Present",
+    year: "B.Tech student",
     title: "B.Tech in Artificial Intelligence & Machine Learning",
-    organization: "Guru Nanak Institute of Technology (GNIT)",
+    organization: "Guru Nanak Institutions",
     location: "Hyderabad, India",
     category: "Education",
-    description: "Pursuing Bachelor of Technology in AI & ML with strong focus on deep learning fundamentals, algorithmic computing, web technologies, and practical AI application development.",
+    description: "Studying Artificial Intelligence and Machine Learning while building full-stack and AI-focused applications.",
     achievements: [
-      "Current Academic Standing: Cumulative Grade Point Average (CGPA) of 7.75 / 10.0",
-      "Core Coursework: Machine Learning, Artificial Intelligence, Data Structures, Python Programming, Database Systems"
+      "Project work spans machine learning, generative AI, web development, and application backends."
     ],
-    badge: "Graduation 2028"
-  },
-  {
-    id: "hackathon-1st",
-    period: "2024",
-    year: "2024",
-    title: "1st Place Winner — 24-Hour Rapid Prototyping Hackathon",
-    organization: "Tech Titans Club",
-    location: "Hyderabad",
-    category: "Award",
-    description: "Secured First Prize in an intensive 24-hour sprint prototyping practical software solutions under strict time constraints, competing against top university engineering teams.",
-    achievements: [
-      "Designed and deployed a working MVP prototype within 24 hours",
-      "Spearheaded core application architecture, frontend interactivity, and real-time database flow"
-    ],
-    badge: "🏆 1st Prize Winner"
-  },
-  {
-    id: "devnovate-volunteer",
-    period: "2024",
-    year: "2024",
-    title: "Technical Volunteer & Event Organizer",
-    organization: "Devnovate 24-Hour National-Level Campus Hackathon",
-    location: "GNIT Campus",
-    category: "Leadership",
-    description: "Contributed as an active event organizer and technical volunteer, managing logistics, technical infrastructure, and assisting participating teams throughout the national-level competition.",
-    achievements: [
-      "Awarded Volunteer Recognition Certificate for exceptional leadership and operational management",
-      "Mentored junior participants on debugging and deployment workflows"
-    ],
-    badge: "National Hackathon"
+    badge: "AI & ML"
   },
   {
     id: "ignite-2026",
@@ -451,90 +281,30 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
     organization: "Guru Nanak Institutions",
     location: "Hyderabad, India",
     category: "Leadership",
-    description: "Contributed to the organizing committee for a 24-hour inter-college AI and ML hackathon, working with students, faculty, and fellow volunteers to support the event.",
-    achievements: ["Received a Certificate of Appreciation for organizing committee service", "Built experience in teamwork, communication, and event coordination"],
+    description: "Served on the organizing committee for a 24-hour inter-college AI and ML hackathon, collaborating with students, faculty, and fellow volunteers.",
+    achievements: [
+      "Received a Certificate of Appreciation for organizing committee service.",
+      "Contributed to teamwork, communication, and event coordination."
+    ],
     badge: "Certificate of Appreciation"
-  },
-  {
-    id: "narayana-inter",
-    period: "2022 — 2024",
-    year: "Passed 2024",
-    title: "Intermediate (Class XII) — MPC Stream",
-    organization: "Narayana Junior College",
-    location: "Hyderabad, India",
-    category: "Education",
-    description: "Completed higher secondary education in Mathematics, Physics, and Chemistry (MPC) with stellar academic excellence.",
-    achievements: [
-      "Academic Standings: Cumulative Score of 95%",
-      "Solid mathematical and analytical foundation for computational modeling"
-    ]
-  },
-  {
-    id: "sri-chaitanya-ssc",
-    period: "2022",
-    year: "Passed 2022",
-    title: "Secondary School Certificate (Class X)",
-    organization: "Sri Chaitanya Techno School",
-    location: "Hyderabad, India",
-    category: "Education",
-    description: "Completed secondary school education with top-tier academic honors.",
-    achievements: [
-      "Academic Standings: Cumulative Grade Point Average (CGPA) of 9.8 / 10.0"
-    ]
   }
 ];
 
 export const CERTIFICATIONS: Certification[] = [
   {
-    id: "cert-google-genai",
-    title: "Introduction to Generative AI",
-    issuer: "Google",
-    date: "Verified",
-    description: "Comprehensive credential covering foundational concepts of Generative AI, transformer architectures, and Google's large-scale AI ecosystems.",
-    skillsCovered: ["Generative AI", "Foundations", "Google Cloud AI"],
-    credentialUrl: "https://github.com/Nagarjuna-1322"
-  },
-  {
-    id: "cert-google-gemini",
-    title: "Large Language Model (LLM) Prompting with Gemini",
-    issuer: "Google",
-    date: "Verified",
-    description: "Advanced techniques in prompt engineering, context window management, few-shot prompting, and utilizing the Gemini model family for reasoning tasks.",
-    skillsCovered: ["Gemini LLM", "Prompt Engineering", "Multimodal Prompts"],
-    credentialUrl: "https://github.com/Nagarjuna-1322"
-  },
-  {
-    id: "cert-ms-prompt-eng",
-    title: "Introduction to Prompt Engineering",
-    issuer: "Microsoft",
-    date: "Verified",
-    description: "Mastery of structured prompting patterns, zero-shot and few-shot calibration, hallucinations reduction, and enterprise LLM integration principles.",
-    skillsCovered: ["Prompt Engineering", "LLM Optimization", "AI Safety"],
-    credentialUrl: "https://github.com/Nagarjuna-1322"
-  },
-  {
-    id: "cert-devnovate-volunteer",
-    title: "Volunteer Recognition Certificate",
-    issuer: "Hackathon / Organization",
-    date: "2024",
-    description: "Awarded for outstanding technical volunteering, logistics coordination, and team mentorship at the Devnovate 24-Hour National Hackathon.",
-    skillsCovered: ["Technical Leadership", "Event Logistics", "Team Mentoring"],
-    credentialUrl: "https://github.com/Nagarjuna-1322"
-  },
-  {
     id: "cert-aws-genai",
     title: "Introduction to Generative AI — Art of the Possible",
     issuer: "AWS",
     date: "Completed",
-    description: "An introductory course on generative AI and its potential applications.",
-    skillsCovered: ["Generative AI", "AI Applications"]
+    description: "AWS Training and Certification course introducing generative AI and its potential applications.",
+    skillsCovered: ["Generative AI", "AI applications"]
   },
   {
     id: "cert-ibm-llm",
     title: "Introduction to Large Language Models",
     issuer: "Other",
     date: "Completed",
-    description: "Course covering large language model fundamentals and their role in generative AI and natural language processing.",
+    description: "IBM SkillsBuild course covering large language model fundamentals and their use in generative AI and NLP.",
     skillsCovered: ["Large Language Models", "Generative AI", "NLP"]
   },
   {
@@ -542,83 +312,80 @@ export const CERTIFICATIONS: Certification[] = [
     title: "Introduction to Claude",
     issuer: "Other",
     date: "Completed",
-    description: "Explored Claude and its capabilities through Claude Academy as part of ongoing AI learning.",
+    description: "Claude Academy learning badge completed as part of ongoing exploration of generative AI tools.",
     skillsCovered: ["Claude", "Generative AI"]
   }
 ];
 
 export const GITHUB_REPOS: GithubRepoInfo[] = [
   {
-    name: "TERRANEX",
-    description: "AI-Powered Smart Logistics & Accessibility Intelligence (Remix TerraNex) with Google GenAI & Leaflet GIS.",
-    stars: 1,
+    name: "SocialMind-Ai",
+    description: "Social media analytics and content strategy workspace with AI-assisted planning and optional memory and platform integrations.",
+    stars: 0,
     forks: 0,
-    language: "TypeScript / React",
-    url: "https://github.com/Nagarjuna-1322/TERRANEX",
-    topics: ["logistics", "ai", "gemini-api", "leaflet", "accessibility", "typescript"],
+    language: "TypeScript",
+    url: "https://github.com/Nagarjuna-1322/SocialMind-Ai",
+    topics: ["social-media", "analytics", "ai", "content-strategy", "react", "typescript"],
     updatedAt: "2026"
   },
   {
-    name: "scholar-ai",
-    description: "AI-powered scholarship discovery and application assistant with Gemini AI, Genkit, and automated essay drafts.",
-    stars: 1,
+    name: "TERRANEX",
+    description: "Flood intelligence, road accessibility mapping, incident review, route evaluation, and offline-first reporting.",
+    stars: 0,
     forks: 0,
-    language: "TypeScript / Next.js",
-    url: "https://github.com/Nagarjuna-1322/scholar-ai",
-    homepage: "https://scholar-ai-seven-lac.vercel.app",
-    topics: ["scholarship-finder", "gemini", "genkit", "nextjs", "firebase", "zod"],
+    language: "TypeScript",
+    url: "https://github.com/Nagarjuna-1322/TERRANEX",
+    topics: ["flood-intelligence", "road-accessibility", "gis", "leaflet", "pwa"],
     updatedAt: "2026"
   },
   {
     name: "carrer-path-prdictor",
-    description: "AI-driven career path predictor with spaCy NLP resume parser, TF-IDF skill matching, and personalized 6-12 month roadmaps.",
-    stars: 1,
+    description: "Career guidance application with resume skill extraction, machine-learning matching, and learning roadmaps.",
+    stars: 0,
     forks: 0,
-    language: "Python / FastAPI",
+    language: "Python",
     url: "https://github.com/Nagarjuna-1322/carrer-path-prdictor",
-    homepage: "https://carrer-path-prdictor.vercel.app",
-    topics: ["machine-learning", "spacy", "career-predictor", "fastapi", "react", "scikit-learn"],
+    topics: ["machine-learning", "spacy", "career-guidance", "fastapi"],
     updatedAt: "2026"
   },
   {
-    name: "protfolio",
-    description: "Interactive 3D developer portfolio website with Three.js WebGL scenes, Lenis smooth scrolling, and Firebase Firestore.",
-    stars: 1,
+    name: "scholarship-Finder",
+    description: "Scholarship search and application assistant with Gemini-powered explanations and essay drafting.",
+    stars: 0,
     forks: 0,
-    language: "TypeScript / React 19",
-    url: "https://github.com/Nagarjuna-1322/protfolio",
-    homepage: "https://protfolio-7iup.vercel.app/",
-    topics: ["threejs", "portfolio", "react", "motion", "firebase", "tailwind"],
+    language: "TypeScript",
+    url: "https://github.com/Nagarjuna-1322/scholarship-Finder",
+    topics: ["scholarships", "gemini", "genkit", "nextjs", "firebase"],
     updatedAt: "2026"
   },
   {
     name: "python",
-    description: "Core Python algorithms, data structures, clean idiomatic scripts, and computational problem-solving routines.",
+    description: "Python practice and programming examples.",
     stars: 0,
     forks: 0,
-    language: "Python 3",
+    language: "Python",
     url: "https://github.com/Nagarjuna-1322/python",
-    topics: ["python", "algorithms", "data-structures", "clean-code"],
+    topics: ["python", "learning"],
     updatedAt: "2026"
   },
   {
     name: "practise",
-    description: "Interactive front-end web development exercises, responsive components, and modern JavaScript experiments.",
+    description: "Web development practice repository.",
     stars: 0,
     forks: 0,
-    language: "JavaScript / HTML",
+    language: "JavaScript",
     url: "https://github.com/Nagarjuna-1322/practise",
-    topics: ["html", "css", "javascript", "web-development"],
+    topics: ["javascript", "web-development", "learning"],
     updatedAt: "2026"
   },
   {
-    name: "nagarjuna",
-    description: "Special GitHub profile repository with developer stats, technical roadmap, and background overview.",
+    name: "portfolio",
+    description: "Portfolio website presenting projects, skills, and experience.",
     stars: 0,
     forks: 0,
-    language: "Markdown",
-    url: "https://github.com/Nagarjuna-1322/nagarjuna",
-    topics: ["profile", "nagarjuna-reddy", "developer-profile"],
+    language: "TypeScript",
+    url: "https://github.com/Nagarjuna-1322/portfolio",
+    topics: ["portfolio", "react", "typescript", "web-development"],
     updatedAt: "2026"
   }
 ];
@@ -632,9 +399,9 @@ export const SOCIAL_LINKS: SocialLink[] = [
   },
   {
     label: "LinkedIn",
-    url: "https://linkedin.com/in/m-nagarjuna-reddy-ab00b5323",
+    url: "https://www.linkedin.com/in/m-nagarjuna-reddy-abo2052028/",
     icon: "Linkedin",
-    username: "m-nagarjuna-reddy-ab00b5323"
+    username: "m-nagarjuna-reddy-abo2052028"
   },
   {
     label: "Email",
