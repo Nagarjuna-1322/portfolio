@@ -292,6 +292,23 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
 
 export const CERTIFICATIONS: Certification[] = [
   {
+    id: "cert-inamigos-internship",
+    title: "Internship Certification",
+    issuer: "InAmigos Foundation (IAF)",
+    date: "Issued Sep 2026 · Expires Oct 2026",
+    description: "Internship certificate listed on LinkedIn. Credential ID: CSR00083159.",
+    badgeCode: "CSR00083159",
+    skillsCovered: ["Prompt engineering", "Artificial intelligence"]
+  },
+  {
+    id: "cert-ignite-2026",
+    title: "Certificate of Appreciation — IGNITE (AI & ML) 2026",
+    issuer: "Hackathon / Organization",
+    date: "2026",
+    description: "Recognition for serving on the organizing committee of a 24-hour inter-college AI and ML hackathon at Guru Nanak Institutions.",
+    skillsCovered: ["Event coordination", "Teamwork", "Leadership"]
+  },
+  {
     id: "cert-aws-genai",
     title: "Introduction to Generative AI — Art of the Possible",
     issuer: "AWS",
@@ -302,21 +319,28 @@ export const CERTIFICATIONS: Certification[] = [
   {
     id: "cert-ibm-llm",
     title: "Introduction to Large Language Models",
+    issuer: "IBM SkillsBuild",
+    date: "Completed",
+    description: "Course covering large language model fundamentals and their use in generative AI and natural language processing.",
+    skillsCovered: ["Large Language Models", "Generative AI", "NLP"]
+  },
+  {
+    id: "cert-intro-genai",
+    title: "Introduction to Generative AI",
     issuer: "Other",
     date: "Completed",
-    description: "IBM SkillsBuild course covering large language model fundamentals and their use in generative AI and NLP.",
-    skillsCovered: ["Large Language Models", "Generative AI", "NLP"]
+    description: "Generative AI course completion certificate shared on LinkedIn.",
+    skillsCovered: ["Generative AI", "AI applications"]
   },
   {
     id: "cert-claude-academy",
     title: "Introduction to Claude",
     issuer: "Other",
     date: "Completed",
-    description: "Claude Academy learning badge completed as part of ongoing exploration of generative AI tools.",
+    description: "Claude Academy learning badge shared on LinkedIn.",
     skillsCovered: ["Claude", "Generative AI"]
   }
 ];
-
 export const GITHUB_REPOS: GithubRepoInfo[] = [
   {
     name: "SocialMind-Ai",
