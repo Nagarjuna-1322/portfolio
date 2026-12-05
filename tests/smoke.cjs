@@ -58,6 +58,6 @@ const data=dataModule.exports;
   await page.addInitScript(()=>{const original=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(type,...args){return type.startsWith('webgl')?null:original.call(this,type,...args);};});
   await page.reload();await page.locator('.gallery-fallback').waitFor();await page.locator('.gallery-fallback').click();await page.getByRole('heading',{name:'Selected work.',exact:true}).waitFor();
   assert.deepEqual(errors,[]);
-  console.log('PASS: complete saved content coverage; all 5 projects, skills, journey, certifications, 7 repos, resume/print, contact validation, live drag, orbital view, mobile, reduced motion and WebGL fallback.');
+  console.log('PASS: complete saved content coverage; all 4 projects, skills, journey, certifications, 7 repos, resume/print, contact validation, live drag, orbital view, mobile, reduced motion and WebGL fallback.');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -23,7 +23,7 @@ export const PERSONAL_INFO = {
   ],
   stats: [
     { label: "Education", value: "B.Tech • AI & ML" },
-    { label: "Public Repositories", value: "9" },
+    { label: "Public Repositories listed", value: "7" },
     { label: "Featured Projects", value: "4" },
     { label: "Community", value: "IGNITE 2026" }
   ]
