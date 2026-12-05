@@ -301,20 +301,89 @@ export const CERTIFICATIONS: Certification[] = [
     skillsCovered: ["Prompt engineering", "Artificial intelligence"]
   },
   {
-    id: "cert-ignite-2026",
-    title: "Certificate of Appreciation — IGNITE (AI & ML) 2026",
+    id: "cert-aws-q-business",
+    title: "Context Extraction from Image Files in Amazon Q Business using LLMs",
+    issuer: "AWS",
+    date: "Completed September 23, 2026",
+    description: "AWS Training & Certification completion certificate for extracting context from image files in Amazon Q Business using large language models.",
+    credentialUrl: "/certificates/aws-q-business-image-extraction.pdf",
+    skillsCovered: ["Amazon Q Business", "Large Language Models", "Context extraction"]
+  },
+  {
+    id: "cert-azure-ai-essentials",
+    title: "Microsoft Azure AI Essentials: Workloads and Machine Learning on Azure",
+    issuer: "LinkedIn Learning",
+    date: "Completed December 5, 2026 · 3 hours 23 minutes",
+    description: "LinkedIn Learning course covering machine learning, Azure AI Foundry, and artificial intelligence on Azure.",
+    credentialUrl: "/certificates/microsoft-azure-ai-essentials.pdf",
+    badgeCode: "d71306fdbcc927e68095341fe63e979bb983e9eeb4bc9abe9824168976aa8fe3",
+    skillsCovered: ["Machine Learning", "Azure AI Foundry", "Artificial Intelligence"]
+  },
+  {
+    id: "cert-github-actions",
+    title: "Practical GitHub Actions",
+    issuer: "LinkedIn Learning",
+    date: "Completed November 29, 2026 · 1 hour 20 minutes",
+    description: "LinkedIn Learning course focused on GitHub Actions and practical CI/CD workflows.",
+    credentialUrl: "/certificates/practical-github-actions.pdf",
+    badgeCode: "bc49f7243d3ea962c61665de574bcb1cb76bcf2c063aadc890100721e72baa0c",
+    skillsCovered: ["GitHub Actions", "Continuous integration", "Continuous delivery"]
+  },
+  {
+    id: "cert-ignite-2026-participation",
+    title: "Certificate of Participation — IGNITE (AI&ML)-2026",
     issuer: "Hackathon / Organization",
-    date: "2026",
-    description: "Recognition for serving on the organizing committee of a 24-hour inter-college AI and ML hackathon at Guru Nanak Institutions.",
+    date: "April 18–19, 2026",
+    description: "Certificate for actively participating in the 24-hour inter-college IGNITE (AI&ML)-2026 hackathon organized by Gurunanak Institute of Technology in collaboration with DEVNOVATE and Student Tribe.",
+    credentialUrl: "/certificates/ignite-2026-participation.pdf",
+    skillsCovered: ["Artificial Intelligence", "Machine Learning", "Hackathon participation"]
+  },
+  {
+    id: "cert-ignite-2026",
+    title: "Certificate of Appreciation — IGNITE (AI & ML)-2026 Organising Committee",
+    issuer: "Hackathon / Organization",
+    date: "April 18–19, 2026",
+    description: "Recognition for outstanding dedication, commitment, and generosity as part of the organizing committee for the 24-hour inter-college IGNITE (AI & ML)-2026 hackathon at Gurunanak Institute of Technology.",
+    credentialUrl: "/certificates/ignite-2026-organising-committee.pdf",
     skillsCovered: ["Event coordination", "Teamwork", "Leadership"]
   },
   {
-    id: "cert-aws-genai",
-    title: "Introduction to Generative AI — Art of the Possible",
-    issuer: "AWS",
-    date: "Completed",
-    description: "AWS Training and Certification course introducing generative AI and its potential applications.",
+    id: "cert-tata-imagination-challenge",
+    title: "Certificate of Participation — Tata Imagination Challenge 2026",
+    issuer: "Tata Group",
+    date: "2026",
+    description: "Certificate recognizing participation in the Tata Quiz of the Tata Imagination Challenge 2026 organized by Tata Group.",
+    credentialUrl: "/certificates/tata-imagination-challenge-2026.pdf",
+    skillsCovered: ["Quiz participation", "Problem solving", "General knowledge"]
+  },
+  {
+    id: "cert-claude-ai-fluency",
+    title: "AI Fluency: Framework and Foundations",
+    issuer: "Claude Academy",
+    date: "Issued November 30, 2026",
+    description: "Claude Academy course completion badge covering the AI Fluency framework and foundations.",
+    credentialUrl: "/certificates/claude-ai-fluency-framework.pdf",
+    badgeCode: "266d2e976ccbbb818820e6dfaab19b9b",
+    skillsCovered: ["AI fluency", "Generative AI", "AI foundations"]
+  },
+  {
+    id: "cert-simplilearn-genai",
+    title: "Introduction to Generative AI",
+    issuer: "Simplilearn",
+    date: "October 24, 2025",
+    description: "Certificate of completion for an Introduction to Generative AI course provided by Simplilearn.",
+    credentialUrl: "/certificates/introduction-to-generative-ai-simplilearn.pdf",
+    badgeCode: "9227993",
     skillsCovered: ["Generative AI", "AI applications"]
+  },
+  {
+    id: "cert-python-basics-unstop",
+    title: "Python Basics",
+    issuer: "Unstop",
+    date: "Completed",
+    description: "Certificate of completion for the Python Basics course provided by Unstop.",
+    credentialUrl: "/certificates/python-basics-unstop.pdf",
+    skillsCovered: ["Python", "Programming fundamentals"]
   },
   {
     id: "cert-ibm-llm",
@@ -323,22 +392,6 @@ export const CERTIFICATIONS: Certification[] = [
     date: "Completed",
     description: "Course covering large language model fundamentals and their use in generative AI and natural language processing.",
     skillsCovered: ["Large Language Models", "Generative AI", "NLP"]
-  },
-  {
-    id: "cert-intro-genai",
-    title: "Introduction to Generative AI",
-    issuer: "Other",
-    date: "Completed",
-    description: "Generative AI course completion certificate shared on LinkedIn.",
-    skillsCovered: ["Generative AI", "AI applications"]
-  },
-  {
-    id: "cert-claude-academy",
-    title: "Introduction to Claude",
-    issuer: "Other",
-    date: "Completed",
-    description: "Claude Academy learning badge shared on LinkedIn.",
-    skillsCovered: ["Claude", "Generative AI"]
   }
 ];
 export const GITHUB_REPOS: GithubRepoInfo[] = [

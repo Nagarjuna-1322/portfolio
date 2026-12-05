@@ -51,7 +51,7 @@ export interface JourneyMilestone {
 export interface Certification {
   id: string;
   title: string;
-  issuer: 'Google' | 'Microsoft' | 'Hackathon / Organization' | 'AWS' | 'IBM SkillsBuild' | 'InAmigos Foundation (IAF)' | 'Other';
+  issuer: 'Google' | 'Microsoft' | 'LinkedIn Learning' | 'Hackathon / Organization' | 'AWS' | 'IBM SkillsBuild' | 'InAmigos Foundation (IAF)' | 'Claude Academy' | 'Simplilearn' | 'Unstop' | 'Tata Group' | 'Other';
   date: string;
   description: string;
   credentialUrl?: string;
