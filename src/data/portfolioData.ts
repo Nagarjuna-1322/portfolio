@@ -8,7 +8,6 @@ export const PERSONAL_INFO = {
   tagline: "AI & ML Student • Full-Stack Developer • Practical AI Builder",
   status: "Available for Internships & Opportunities",
   location: "Hyderabad, India",
-  phone: "+91 7569304566",
   email: "mmnagarjunareddy@gmail.com",
   githubUrl: "https://github.com/Nagarjuna-1322",
   githubUsername: "Nagarjuna-1322",
